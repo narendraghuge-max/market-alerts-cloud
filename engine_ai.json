@@ -1,6 +1,6 @@
 {
-  "aiTs": "11/30/2026, 5:01:06 PM (Gemini)",
-  "aiEpoch": 1796076066696,
+  "aiTs": "11/30/2026, 5:31:06 PM (Gemini)",
+  "aiEpoch": 1796077866790,
   "v": 11,
   "src": "Gemini",
   "modes": {
@@ -10,54 +10,52 @@
           "sym": "QQQI",
           "action": "Trim",
           "targetPct": 20,
-          "note": "Reduce concentration, preserve capital"
+          "note": "Reduce concentration, cure breach"
         },
         {
           "sym": "SPY",
           "action": "Trim",
           "targetPct": 20,
-          "note": "Reduce broad index exposure"
+          "note": "Reduce concentration, de-risk"
         },
         {
           "sym": "QQQ",
           "action": "Trim",
           "targetPct": 10,
-          "note": "Reduce broad index exposure"
+          "note": "Reduce concentration, de-risk"
         },
         {
           "sym": "SMH",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit underperforming semis"
+          "note": "Below stop, downtrend, de-risk"
         },
         {
           "sym": "SOXL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Eliminate leveraged ETF risk"
+          "note": "Leveraged ETF, below stop"
         },
         {
           "sym": "SPAL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Eliminate leveraged ETF risk"
+          "note": "Leveraged ETF, below stop"
         },
         {
           "sym": "MUU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit underperforming semis"
+          "note": "Below stop, downtrend, de-risk"
         }
       ],
       "plan": [
-        "Reduce QQQI to 20% to lower concentration and preserve capital.",
-        "Trim SPY and QQQ to 20% and 10% respectively, reducing broad index exposure.",
-        "Sell SMH, SOXL, SPAL, and MUU to zero, cutting leveraged ETF and semiconductor risk.",
-        "This plan prioritizes capital preservation with a significant cash buffer.",
-        "Expect lower volatility and a modest target return.",
-        "Tight stops will be maintained to limit potential losses."
+        "Trim QQQI to 20% to reduce concentration and cure the mandate breach.",
+        "Reduce SPY and QQQ to 20% and 10% respectively to lower broad market exposure.",
+        "Sell all SMH, SOXL, SPAL, and MUU positions due to being below stops and/or leveraged.",
+        "This plan prioritizes capital preservation by cutting leveraged ETFs and reducing overall risk."
       ],
-      "read": "This mode focuses on capital preservation, aiming for a low target return of around 1.5% per month. It significantly reduces risk by cutting leveraged ETFs and underperforming sectors, holding a larger cash buffer. Drawdowns are expected to be minimal."
+      "read": "This conservative plan aims for a modest ~1.5% monthly return, focusing on capital preservation. It significantly reduces leverage and concentration, leading to lower expected drawdowns."
     },
     "balanced": {
       "moves": [
@@ -65,54 +63,52 @@
           "sym": "QQQI",
           "action": "Trim",
           "targetPct": 15,
-          "note": "Reduce income concentration"
+          "note": "Reduce concentration, cure breach"
         },
         {
           "sym": "SPY",
           "action": "Trim",
           "targetPct": 20,
-          "note": "Maintain broad index exposure"
+          "note": "Reduce concentration, risk-first"
         },
         {
           "sym": "QQQ",
           "action": "Trim",
           "targetPct": 10,
-          "note": "Reduce broad index exposure"
+          "note": "Reduce concentration, risk-first"
         },
         {
           "sym": "CRWD",
           "action": "Trim",
           "targetPct": 5,
-          "note": "Reduce tech concentration"
+          "note": "Reduce concentration, risk-first"
         },
         {
           "sym": "SMH",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit underperforming semis"
+          "note": "Below stop, downtrend, reduce risk"
         },
         {
           "sym": "SOXL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Eliminate leveraged ETF risk"
+          "note": "Leveraged ETF, below stop"
         },
         {
           "sym": "SPAL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Eliminate leveraged ETF risk"
+          "note": "Leveraged ETF, below stop"
         }
       ],
       "plan": [
-        "Trim QQQI to 15% and CRWD to 5% to reduce concentration.",
-        "Maintain SPY at 20% and QQQ at 10% for broad index exposure.",
-        "Sell SMH, SOXL, and SPAL to zero, cutting leveraged ETF and semiconductor risk.",
-        "This plan balances risk reduction with growth potential.",
-        "A moderate cash buffer will be maintained.",
-        "Expect a target return of around 2.5% per month with controlled drawdowns."
+        "Trim QQQI to 15% to address concentration and align with a balanced approach.",
+        "Reduce SPY and QQQ to 20% and 10% respectively, and CRWD to 5% for better diversification.",
+        "Sell all SMH, SOXL, and SPAL positions to reduce exposure to underperforming and leveraged assets.",
+        "This plan balances growth potential with risk management, maintaining a moderate cash buffer."
       ],
-      "read": "This balanced approach targets about 2.5% monthly return, prioritizing risk management. It reduces concentration in income and tech while maintaining broad index exposure and eliminating leveraged ETFs. Drawdowns are expected to be moderate."
+      "read": "This balanced plan targets around 2.5% monthly growth, prioritizing risk management. It reduces overall leverage and concentration, aiming for a more stable growth trajectory with moderate drawdowns."
     },
     "aggressive": {
       "moves": [
@@ -120,7 +116,7 @@
           "sym": "QQQI",
           "action": "Trim",
           "targetPct": 10,
-          "note": "Reduce income exposure"
+          "note": "Reduce concentration, cure breach"
         },
         {
           "sym": "SPY",
@@ -138,13 +134,13 @@
           "sym": "SMH",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit underperforming semis"
+          "note": "Below stop, downtrend, exit"
         },
         {
           "sym": "SOXL",
           "action": "Add",
           "targetPct": 6,
-          "note": "Increase leveraged ETF exposure"
+          "note": "Add leveraged semis, high conviction"
         },
         {
           "sym": "CRWD",
@@ -156,18 +152,17 @@
           "sym": "VST",
           "action": "Buy",
           "targetPct": 8,
-          "note": "Add strong scanner setup"
+          "note": "Strong scanner setup, new add"
         }
       ],
       "plan": [
-        "Trim QQQI to 10% and SPY/QQQ to 15%/10% to reduce broad exposure.",
-        "Sell SMH to zero, exiting underperforming semiconductors.",
-        "Add SOXL to 6% and CRWD to 15% to increase leveraged and AI/Software exposure.",
-        "Buy VST at 8% as a strong scanner setup.",
-        "This plan embraces higher leverage and concentration for growth.",
-        "Expect a target return of around 4% per month, with significantly higher potential drawdowns."
+        "Trim QQQI to 10%, SPY to 15%, and QQQ to 10% to free up capital and cure the breach.",
+        "Sell SMH entirely as it is below its stop and in a downtrend.",
+        "Add to SOXL to 6% and CRWD to 15% to lean into high-conviction sectors.",
+        "Buy VST at 8% as a new position, leveraging its strong scanner setup.",
+        "This plan uses leverage and concentration for aggressive growth, with strict stop discipline."
       ],
-      "read": "This aggressive mode aims for high growth (target ~4% monthly) by increasing leverage and concentrating in strong setups like VST and CRWD, while adding to SOXL. It accepts significantly higher potential drawdowns and the risks of leveraged ETF decay. A smaller cash buffer is maintained."
+      "read": "This aggressive plan aims for higher growth, targeting around 4% monthly, by leveraging high-conviction setups. It involves significantly higher risk, including potential for larger drawdowns and daily decay from leveraged ETFs. Strict stop discipline is crucial."
     },
     "income": {
       "moves": [
@@ -175,54 +170,52 @@
           "sym": "QQQI",
           "action": "Add",
           "targetPct": 30,
-          "note": "Increase income focus"
+          "note": "Increase income exposure, cure breach"
         },
         {
           "sym": "SPY",
           "action": "Trim",
           "targetPct": 20,
-          "note": "Maintain broad index exposure"
+          "note": "Reduce broad index, favor income"
         },
         {
           "sym": "QQQ",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Eliminate growth-oriented index"
+          "note": "Exit broad index, favor income"
         },
         {
           "sym": "SMH",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit underperforming semis"
+          "note": "Exit high-beta, below stop"
         },
         {
           "sym": "CRWD",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit high-beta tech"
+          "note": "Exit high-beta, favor income"
         },
         {
           "sym": "SOXL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Eliminate leveraged ETF risk"
+          "note": "Exit leveraged ETF, high-beta"
         },
         {
           "sym": "SPAL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Eliminate leveraged ETF risk"
+          "note": "Exit leveraged ETF, high-beta"
         }
       ],
       "plan": [
-        "Increase QQQI to 30% to maximize income generation.",
-        "Maintain SPY at 20% for broad index exposure.",
-        "Sell QQQ, SMH, CRWD, SOXL, and SPAL to zero, cutting growth and leveraged ETF risk.",
-        "This plan prioritizes steady monthly distributions over growth.",
-        "A cash buffer will be maintained for stability.",
-        "Expect a target return of around 1% per month with very low drawdowns."
+        "Add to QQQI, increasing its allocation to 30% for enhanced income generation.",
+        "Trim SPY to 20% and sell QQQ entirely to reduce broad market exposure.",
+        "Sell all SMH, CRWD, SOXL, and SPAL positions to eliminate high-beta and leveraged holdings.",
+        "This plan prioritizes steady monthly distributions and capital preservation over growth."
       ],
-      "read": "This income-focused mode targets a low return of about 1% monthly, prioritizing stable distributions and capital preservation. It shifts heavily into QQQI, sells growth-oriented and leveraged assets, and maintains a cash buffer. Drawdowns are expected to be minimal, but growth potential is also limited."
+      "read": "This income plan targets approximately 1% monthly yield by focusing on income-generating ETFs. While aiming for steady distributions, NAV can still fluctuate, and it is not a guaranteed savings account. Drawdowns are expected to be lower than growth-oriented plans."
     }
   }
 }
