@@ -1,6 +1,6 @@
 {
-  "aiTs": "11/30/2026, 4:31:21 AM (Gemini)",
-  "aiEpoch": 1796031081713,
+  "aiTs": "11/30/2026, 5:01:19 AM (Gemini)",
+  "aiEpoch": 1796032879351,
   "v": 11,
   "src": "Gemini",
   "modes": {
@@ -22,47 +22,41 @@
           "sym": "QQQ",
           "action": "Trim",
           "targetPct": 10,
-          "note": "Reduce concentration, meet mandate"
+          "note": "Reduce concentration, below stop"
         },
         {
           "sym": "SMH",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut leveraged ETF, below stop"
+          "note": "Below stop, high loss, leveraged"
         },
         {
           "sym": "CRWD",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Reduce tech concentration"
+          "note": "Trimmed, take profit, reduce tech"
         },
         {
           "sym": "METU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut leveraged ETF, below stop"
-        },
-        {
-          "sym": "SNOW",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Below stop, reduce tech"
+          "note": "Trimmed, below stop, reduce tech"
         },
         {
           "sym": "SOXL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut all leveraged ETFs"
+          "note": "Sell all leveraged ETFs"
         }
       ],
       "plan": [
-        "Trim QQQI to 20% and SPY to 20% to reduce concentration and meet the mandate.",
-        "Trim QQQ to 10% to further reduce broad index exposure.",
-        "Sell all leveraged ETFs (SMH, METU, SOXL, SPAL, MSFU, MUU) to zero for capital preservation.",
-        "Sell CRWD and SNOW to reduce tech concentration and exit positions below stop.",
-        "This plan prioritizes capital preservation and a large cash buffer."
+        "Trim QQQI to 20% and SPY to 20% to reduce concentration and meet mandate limits.",
+        "Trim QQQ to 10% due to being below its stop and to reduce broad index exposure.",
+        "Sell SMH, METU, and SOXL to eliminate leveraged ETFs and high-loss positions.",
+        "Sell CRWD to take profit and reduce overall tech concentration.",
+        "This plan prioritizes capital preservation by cutting all leveraged ETFs and reducing overall risk."
       ],
-      "read": "This conservative plan targets approximately 1.5% per month with a focus on capital preservation. Expect lower drawdowns but also limited upside potential. The primary risk is underperforming in a strong bull market."
+      "read": "This conservative plan aims for approximately 1.5% monthly returns with a focus on capital preservation. Expect lower drawdowns but also limited upside potential. The primary risk is market-wide downturns affecting broad index holdings."
     },
     "balanced": {
       "moves": [
@@ -82,47 +76,41 @@
           "sym": "QQQ",
           "action": "Trim",
           "targetPct": 10,
-          "note": "Reduce concentration, meet mandate"
+          "note": "Reduce concentration, below stop"
         },
         {
           "sym": "SMH",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Below stop, reduce concentration"
+          "note": "Below stop, high loss, reduce tech"
         },
         {
           "sym": "METU",
           "action": "Trim",
           "targetPct": 3,
-          "note": "Reduce leveraged exposure"
-        },
-        {
-          "sym": "SNOW",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Below stop, reduce tech"
+          "note": "Reduce exposure, below stop"
         },
         {
           "sym": "SOXL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Reduce leveraged exposure"
+          "note": "Sell all leveraged ETFs"
         },
         {
-          "sym": "MSFU",
+          "sym": "CRWD",
           "action": "Trim",
-          "targetPct": 2,
-          "note": "Reduce leveraged exposure"
+          "targetPct": 5,
+          "note": "Take profit, reduce concentration"
         }
       ],
       "plan": [
-        "Trim QQQI to 15%, SPY to 20%, and QQQ to 10% to reduce concentration and meet the mandate.",
-        "Sell SMH and SNOW due to being below stop and to reduce tech concentration.",
-        "Trim METU and MSFU to reduce overall leveraged exposure.",
-        "Sell SOXL to further reduce leveraged exposure.",
-        "This plan balances broad index exposure with quality tech and a small cash buffer."
+        "Trim QQQI to 15% and SPY to 20% to reduce concentration and meet mandate limits.",
+        "Trim QQQ to 10% due to being below its stop and to reduce broad index exposure.",
+        "Sell SMH and SOXL to eliminate high-loss positions and all leveraged ETFs.",
+        "Trim METU to 3% and CRWD to 5% to reduce overall tech concentration and take some profit.",
+        "This plan balances risk and growth by reducing leverage and concentration while maintaining core holdings."
       ],
-      "read": "This balanced plan targets approximately 2.5% per month, focusing on risk-first growth. It aims for a blend of stability and growth, with moderate drawdowns. The risk lies in market volatility impacting both broad and tech holdings."
+      "read": "This balanced plan targets approximately 2.5% monthly returns, prioritizing risk-first growth. It aims for a moderate drawdown profile. The main risk is continued weakness in the tech sector impacting remaining holdings."
     },
     "aggressive": {
       "moves": [
@@ -130,59 +118,54 @@
           "sym": "QQQI",
           "action": "Trim",
           "targetPct": 10,
-          "note": "Reduce income, increase growth"
+          "note": "Reduce income, increase growth focus"
         },
         {
           "sym": "SPY",
           "action": "Trim",
           "targetPct": 15,
-          "note": "Reduce broad, increase growth"
+          "note": "Reduce broad index, increase tech"
         },
         {
           "sym": "QQQ",
           "action": "Trim",
           "targetPct": 10,
-          "note": "Reduce broad, increase growth"
+          "note": "Reduce concentration, below stop"
         },
         {
           "sym": "SMH",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Below stop, reallocate"
+          "note": "Below stop, high loss, reallocate"
         },
         {
           "sym": "CRWD",
           "action": "Add",
           "targetPct": 15,
-          "note": "Press what is working"
+          "note": "Press strength, high P&L"
         },
         {
           "sym": "METU",
           "action": "Add",
           "targetPct": 6,
-          "note": "Increase leveraged tech"
-        },
-        {
-          "sym": "SNOW",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Below stop, reallocate"
+          "note": "Increase exposure to AI/Software"
         },
         {
           "sym": "SOXL",
           "action": "Add",
           "targetPct": 6,
-          "note": "Increase leveraged semiconductors"
+          "note": "Increase leveraged semis exposure"
         }
       ],
       "plan": [
-        "Trim QQQI to 10%, SPY to 15%, and QQQ to 10% to free up capital for higher growth.",
-        "Sell SMH and SNOW due to being below stop and reallocate capital.",
-        "Add to CRWD to 15% as it is performing well and meets the discipline.",
-        "Add to METU to 6% and SOXL to 6% to increase leveraged exposure in tech and semiconductors.",
-        "This plan uses leverage and concentrates in high-scoring setups for aggressive growth."
+        "Trim QQQI to 10% and SPY to 15% to shift focus from income/broad index to growth.",
+        "Trim QQQ to 10% due to being below its stop and to reallocate capital.",
+        "Sell SMH to exit a high-loss position and reallocate capital to stronger setups.",
+        "Add to CRWD to 15% and METU to 6% to press strength in AI/Software.",
+        "Add to SOXL to 6% to increase leveraged semiconductor exposure, within mandate.",
+        "This plan aggressively leans into high-scoring setups and leverage for stretched growth."
       ],
-      "read": "This aggressive plan targets approximately 4% per month, aiming for stretch growth. It involves significant leverage and concentration, leading to higher potential upside but also substantially larger drawdowns. Leveraged ETFs decay daily, and strict stop discipline is critical to manage rapid losses."
+      "read": "This aggressive plan targets approximately 4% monthly returns, aiming for stretched growth. It carries significantly higher risk, including larger potential drawdowns and daily decay from leveraged ETFs. Strict stop discipline is crucial to manage amplified losses."
     },
     "income": {
       "moves": [
@@ -190,59 +173,53 @@
           "sym": "QQQI",
           "action": "Add",
           "targetPct": 30,
-          "note": "Increase income exposure"
+          "note": "Increase income focus, meet mandate"
         },
         {
           "sym": "SPY",
           "action": "Trim",
           "targetPct": 20,
-          "note": "Reduce broad, increase income"
+          "note": "Reduce broad index, increase income"
         },
         {
           "sym": "QQQ",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Reduce growth, increase income"
+          "note": "Exit broad index, focus income"
         },
         {
           "sym": "SMH",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut all high-beta/leveraged"
+          "note": "Exit high-beta, high loss"
         },
         {
           "sym": "CRWD",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut all high-beta/leveraged"
+          "note": "Exit high-beta, take profit"
         },
         {
           "sym": "METU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut all high-beta/leveraged"
-        },
-        {
-          "sym": "SNOW",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Cut all high-beta/leveraged"
+          "note": "Exit high-beta, high loss"
         },
         {
           "sym": "SOXL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut all high-beta/leveraged"
+          "note": "Exit all leveraged ETFs"
         }
       ],
       "plan": [
-        "Add to QQQI to 30% to maximize income exposure.",
-        "Trim SPY to 20% and sell QQQ to zero to reduce growth-oriented broad index exposure.",
-        "Sell all high-beta and leveraged ETFs (SMH, CRWD, METU, SNOW, SOXL, PLTU, MSFU, SMCI, MUU, SPAL) to near zero.",
+        "Add to QQQI to 30% to significantly increase income exposure, within mandate.",
+        "Trim SPY to 20% to reduce broad index exposure and reallocate to income.",
+        "Sell QQQ, SMH, CRWD, METU, and SOXL to eliminate high-beta, high-loss, and leveraged positions.",
         "This plan prioritizes steady monthly distributions and low drawdown over growth.",
-        "A cash buffer will be maintained for stability."
+        "All leveraged ETFs and high-beta single names are cut to near zero."
       ],
-      "read": "This income plan targets approximately 1% per month, focusing on parking cash for yield. It prioritizes low drawdown and reliable income, but distributions are variable and NAV can still fall in a selloff. This is not a savings account."
+      "read": "This income plan targets approximately 1% monthly distributions, focusing on parking cash for yield. It aims for low drawdown but NAV can still fall in a selloff. Distributions are variable and not guaranteed, this is not a savings account."
     }
   }
 }
