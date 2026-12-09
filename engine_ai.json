@@ -1,114 +1,114 @@
 {
-  "aiTs": "12/9/2026, 7:31:13 AM (Gemini)",
-  "aiEpoch": 1796819473452,
+  "aiTs": "12/9/2026, 8:01:17 AM (auto)",
+  "aiEpoch": 1796821277319,
   "v": 11,
-  "src": "Gemini",
+  "src": "auto",
   "modes": {
     "conservative": {
       "moves": [
         {
-          "sym": "SOXL",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Cut leveraged tech to zero."
-        },
-        {
-          "sym": "SPAL",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Eliminate speculative space exposure."
-        },
-        {
-          "sym": "MUU",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Exit breached semiconductor hedge."
-        },
-        {
-          "sym": "MSFU",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Exit breached software hedge."
-        },
-        {
           "sym": "METU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Remove high-beta software exposure."
+          "note": "no leverage"
         },
         {
           "sym": "PLTU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Remove leveraged software position."
+          "note": "no leverage"
+        },
+        {
+          "sym": "MSFU",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "no leverage"
+        },
+        {
+          "sym": "SOXL",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "no leverage"
+        },
+        {
+          "sym": "SPAL",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "no leverage"
+        },
+        {
+          "sym": "MUU",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "no leverage"
         },
         {
           "sym": "QQQI",
           "action": "Trim",
           "targetPct": 20,
-          "note": "Cure concentration breach safely."
+          "note": "cap single name"
         }
       ],
       "plan": [
-        "Sell all leveraged and declining positions to protect equity.",
-        "Trim QQQI down to twenty percent to clear mandate limits.",
-        "Hold a large cash buffer to completely avoid margin calls.",
-        "Prioritize capital preservation over aggressive growth targets."
+        "Exit leveraged ETFs (METU, PLTU, MSFU, SOXL, SPAL, MUU) - they decay and can gap against you.",
+        "Trim QQQI (27%) to ~20% to cap single-name risk.",
+        "Lean on income (QQQI) + broad index; hold a 15-20% cash buffer.",
+        "Use tight stops - the goal is small, steady gains and shallow drawdowns."
       ],
-      "read": "Targeting roughly one and a half percent per month through capital preservation and heavy cash buffering. The primary risk is missing a sharp rebound, but your margin vulnerability is completely neutralized."
+      "read": "A ~1.5%/mo steady target is realistic for a de-risked book; expect calmer swings but you give up some upside in strong tapes. Preservation first."
     },
     "balanced": {
       "moves": [
         {
-          "sym": "SOXL",
-          "action": "Trim",
-          "targetPct": 2,
-          "note": "Reduce high-risk leverage exposure."
-        },
-        {
-          "sym": "SPAL",
-          "action": "Trim",
-          "targetPct": 1,
-          "note": "Scale back speculative space exposure."
-        },
-        {
-          "sym": "MUU",
-          "action": "Trim",
-          "targetPct": 1,
-          "note": "Reduce damaged semiconductor exposure."
-        },
-        {
-          "sym": "MSFU",
-          "action": "Trim",
-          "targetPct": 2,
-          "note": "Decrease software leverage risk."
-        },
-        {
           "sym": "METU",
           "action": "Trim",
           "targetPct": 3,
-          "note": "Trim software bet to manage risk."
+          "note": "cut leverage/decay"
         },
         {
           "sym": "PLTU",
           "action": "Trim",
           "targetPct": 2,
-          "note": "Reduce software allocation."
+          "note": "cut leverage/decay"
+        },
+        {
+          "sym": "MSFU",
+          "action": "Trim",
+          "targetPct": 2,
+          "note": "cut leverage/decay"
+        },
+        {
+          "sym": "SOXL",
+          "action": "Trim",
+          "targetPct": 2,
+          "note": "cut leverage/decay"
+        },
+        {
+          "sym": "SPAL",
+          "action": "Trim",
+          "targetPct": 1,
+          "note": "cut leverage/decay"
+        },
+        {
+          "sym": "MUU",
+          "action": "Trim",
+          "targetPct": 1,
+          "note": "cut leverage/decay"
         },
         {
           "sym": "TZA",
           "action": "Buy",
           "targetPct": 4,
-          "note": "Add strong scanner long hedge setup."
+          "note": "scanner top setup"
         }
       ],
       "plan": [
-        "Trim extreme leveraged positions to reduce overall book risk.",
-        "Decrease single-name concentrations toward healthier levels.",
-        "Add the top-scoring TZA long setup for tactical balance.",
-        "Maintain a steady ten percent cash buffer against margin pressure."
+        "Keep leveraged ETFs small (<=3%) and on tight stops - they decay and amplify drawdowns.",
+        "Hold single names near ~25% max.",
+        "Best fresh setup: TZA: BUY 10/12, entry 49.98-49.94, stop 49.78, targets 50.9/51.17/51.32, R 4.43. A starter (~4%) only if it triggers.",
+        "Hold a ~10% cash buffer and respect every stop."
       ],
-      "read": "Targeting roughly two and a half percent per month using risk-first growth. The risk is that lingering tech exposure could still trigger drawdowns if market weakness persists."
+      "read": "A ~2.5%/mo target is aggressive but not impossible in a strong tape; hinges on cutting concentration/leverage + consistency. Expect losing months - size so a bad one (~-37.44%) doesn't force your hand."
     },
     "aggressive": {
       "moves": [
@@ -116,52 +116,52 @@
           "sym": "METU",
           "action": "Add",
           "targetPct": 6,
-          "note": "Press working software position."
+          "note": "lean into momentum"
         },
         {
           "sym": "PLTU",
           "action": "Add",
           "targetPct": 6,
-          "note": "Increase exposure to strong software…"
+          "note": "lean into momentum"
         },
         {
           "sym": "MSFU",
           "action": "Add",
           "targetPct": 6,
-          "note": "Scale up software momentum play."
+          "note": "lean into momentum"
         },
         {
           "sym": "SOXL",
           "action": "Add",
           "targetPct": 6,
-          "note": "Increase tactical semiconductor…"
+          "note": "lean into momentum"
         },
         {
           "sym": "SPAL",
           "action": "Add",
           "targetPct": 6,
-          "note": "Scale up space sector exposure."
+          "note": "lean into momentum"
         },
         {
           "sym": "MUU",
           "action": "Add",
           "targetPct": 6,
-          "note": "Press high-beta semiconductor bet."
+          "note": "lean into momentum"
         },
         {
           "sym": "TZA",
           "action": "Buy",
           "targetPct": 6,
-          "note": "Add high-scoring scanner long…"
+          "note": "high-conviction setup"
         }
       ],
       "plan": [
-        "Press into working leveraged ETFs with strict stops.",
-        "Concentrate capital in high-scoring momentum setups.",
-        "Keep a minimal cash buffer of five percent.",
-        "Accept higher volatility and leverage decay for potential growth."
+        "Lean into leveraged ETFs (METU, PLTU, MSFU, SOXL, SPAL, MUU) toward ~6% each - but hold a STRICT stop; they decay and can drop hard fast.",
+        "Press the strongest scanner setup: TZA: BUY 10/12, entry 49.98-49.94, stop 49.78, targets 50.9/51.17/51.32, R 4.43 (~6%).",
+        "Run a small (~5%) cash buffer - stay invested for the upside.",
+        "Wider but STRICT stops. This mode can lose a lot fast - discipline is everything."
       ],
-      "read": "Targeting roughly four percent per month through stretch growth and aggressive leverage. This mode carries a severe risk of deep drawdowns and rapid leverage decay if the market turns sharply against you."
+      "read": "A ~4%/mo stretch target needs leverage + a strong tape + tight discipline; the same leverage means a bad month can run past -64%. Higher upside AND higher risk of a deep drawdown - not a promise."
     },
     "income": {
       "moves": [
@@ -169,52 +169,52 @@
           "sym": "METU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Remove volatile software exposure."
+          "note": "too volatile to park"
         },
         {
           "sym": "PLTU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit speculative software position."
+          "note": "too volatile to park"
         },
         {
           "sym": "MSFU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut leveraged software holding."
+          "note": "too volatile to park"
         },
         {
           "sym": "SOXL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Eliminate high-beta semiconductor…"
+          "note": "too volatile to park"
         },
         {
           "sym": "SPAL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit space sector exposure."
+          "note": "too volatile to park"
         },
         {
           "sym": "MUU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Clear damaged semiconductor holding."
+          "note": "too volatile to park"
         },
         {
           "sym": "QQQI",
           "action": "Add",
           "targetPct": 30,
-          "note": "Rotate into covered-call income yield."
+          "note": "income anchor"
         }
       ],
       "plan": [
-        "Cut all high-beta single names and leveraged ETFs.",
-        "Rotate freed capital into QQQI for monthly distributions.",
-        "Maintain a reliable cash buffer to prioritize low drawdown.",
-        "Focus on steady income generation rather than capital appreciation."
+        "Exit leveraged ETFs (METU, PLTU, MSFU, SOXL, SPAL, MUU) - too volatile for parked cash.",
+        "Build QQQI toward ~30% as your monthly-distribution anchor.",
+        "Keep the rest in broad index + a cash buffer; the distributions pay you monthly.",
+        "Low-drawdown income park - but NAV can still dip and distributions vary (not a savings account)."
       ],
-      "read": "Targeting roughly one percent per month by parking cash for yield through covered-call ETFs. Note that distributions are variable and underlying net asset values can still decline during broader market selloffs."
+      "read": "Covered-call ETFs (QQQI/JEPQ/JEPI/SPYI) can distribute ~1%/mo (~13%/yr) as steady income, but they cap upside and NAV can fall in a selloff. Good for parking cash for yield, not for growth; distributions are variable, not guaranteed."
     }
   }
 }
