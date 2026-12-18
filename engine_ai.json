@@ -1,146 +1,167 @@
 {
-  "aiTs": "12/18/2026, 12:01:31 PM (Gemini)",
-  "aiEpoch": 1797613291654,
+  "aiTs": "12/18/2026, 12:31:16 PM (auto)",
+  "aiEpoch": 1797615076266,
   "v": 11,
-  "src": "Gemini",
+  "src": "auto",
   "modes": {
     "conservative": {
       "moves": [
         {
+          "sym": "METU",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "no leverage"
+        },
+        {
           "sym": "SOXL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut leveraged ETF"
+          "note": "no leverage"
+        },
+        {
+          "sym": "PLTU",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "no leverage"
         },
         {
           "sym": "SPAL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut leveraged ETF"
+          "note": "no leverage"
         },
         {
-          "sym": "SMH",
+          "sym": "MUU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut weak semiconductor"
+          "note": "no leverage"
+        },
+        {
+          "sym": "MSFU",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "no leverage"
         },
         {
           "sym": "QQQI",
           "action": "Trim",
           "targetPct": 20,
-          "note": "Reduce concentration"
-        },
-        {
-          "sym": "SPY",
-          "action": "Add",
-          "targetPct": 15,
-          "note": "Add broad index"
-        },
-        {
-          "sym": "CRWD",
-          "action": "Watch",
-          "targetPct": 10,
-          "note": "Hold quality tech"
+          "note": "cap single name"
         }
       ],
       "plan": [
-        "Sell all leveraged ETFs (SOXL, SPAL) to zero.",
-        "Sell the weak semiconductor holding (SMH).",
-        "Reduce the income ETF (QQQI) to 20% to ease concentration.",
-        "Add to the broad index ETF (SPY) to increase stability.",
-        "Keep the strong AI/Software name (CRWD) but watch for entry."
+        "Exit leveraged ETFs (METU, SOXL, PLTU, SPAL, MUU, MSFU) - they decay and can gap against you.",
+        "Trim QQQI (26%) to ~20% to cap single-name risk.",
+        "Lean on income (QQQI) + broad index; hold a 15-20% cash buffer.",
+        "Use tight stops - the goal is small, steady gains and shallow drawdowns."
       ],
-      "read": "This plan prioritizes capital preservation with a target of around 1.5% monthly growth. It significantly reduces leverage and focuses on broader market exposure and quality holdings, aiming for lower drawdowns."
+      "read": "A ~1.5%/mo steady target is realistic for a de-risked book; expect calmer swings but you give up some upside in strong tapes. Preservation first."
     },
     "balanced": {
       "moves": [
         {
-          "sym": "QQQI",
+          "sym": "METU",
           "action": "Trim",
-          "targetPct": 20,
-          "note": "Reduce concentration"
+          "targetPct": 3,
+          "note": "cut leverage/decay"
         },
         {
           "sym": "SOXL",
           "action": "Trim",
           "targetPct": 2,
-          "note": "Reduce leveraged ETF"
+          "note": "cut leverage/decay"
         },
         {
-          "sym": "SMH",
+          "sym": "PLTU",
           "action": "Trim",
-          "targetPct": 3,
-          "note": "Reduce weak semiconductor"
+          "targetPct": 2,
+          "note": "cut leverage/decay"
         },
         {
-          "sym": "ZS",
+          "sym": "SPAL",
+          "action": "Trim",
+          "targetPct": 1,
+          "note": "cut leverage/decay"
+        },
+        {
+          "sym": "MUU",
+          "action": "Trim",
+          "targetPct": 1,
+          "note": "cut leverage/decay"
+        },
+        {
+          "sym": "MSFU",
+          "action": "Trim",
+          "targetPct": 1,
+          "note": "cut leverage/decay"
+        },
+        {
+          "sym": "ASML",
           "action": "Buy",
           "targetPct": 4,
-          "note": "Add quality AI/Software"
-        },
-        {
-          "sym": "SPY",
-          "action": "Add",
-          "targetPct": 10,
-          "note": "Add broad index"
+          "note": "scanner top setup"
         }
       ],
       "plan": [
-        "Trim the income ETF (QQQI) to 20% to manage concentration.",
-        "Reduce exposure to the leveraged semiconductor ETF (SOXL) to 2%.",
-        "Trim the weak semiconductor holding (SMH) to 3%.",
-        "Initiate a new position in a quality AI/Software name (ZS).",
-        "Increase allocation to the broad index ETF (SPY)."
+        "Keep leveraged ETFs small (<=3%) and on tight stops - they decay and amplify drawdowns.",
+        "Hold single names near ~25% max.",
+        "Best fresh setup: ASML: WATCH 8/12, entry 1391.62-1388.02, stop 1380.96, targets 1443.72/1480.17/1493.48, R 4.89. A starter (~4%) only if it triggers.",
+        "Hold a ~10% cash buffer and respect every stop."
       ],
-      "read": "This balanced approach aims for about 2.5% monthly growth by managing risk first. It reduces leverage and concentration while adding a new quality tech name and increasing broad market exposure. Drawdowns are expected to be moderate."
+      "read": "A ~2.5%/mo target is aggressive but not impossible in a strong tape; hinges on cutting concentration/leverage + consistency. Expect losing months - size so a bad one (~-30.91%) doesn't force your hand."
     },
     "aggressive": {
       "moves": [
         {
-          "sym": "QQQI",
-          "action": "Trim",
-          "targetPct": 20,
-          "note": "Reduce concentration"
-        },
-        {
           "sym": "METU",
           "action": "Add",
           "targetPct": 6,
-          "note": "Increase leveraged AI/Software"
-        },
-        {
-          "sym": "PLTU",
-          "action": "Add",
-          "targetPct": 6,
-          "note": "Increase leveraged AI/Software"
+          "note": "lean into momentum"
         },
         {
           "sym": "SOXL",
           "action": "Add",
           "targetPct": 6,
-          "note": "Increase leveraged semiconductor"
+          "note": "lean into momentum"
         },
         {
-          "sym": "SMCI",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Cut weak semiconductor"
+          "sym": "PLTU",
+          "action": "Add",
+          "targetPct": 6,
+          "note": "lean into momentum"
         },
         {
-          "sym": "MCHP",
+          "sym": "SPAL",
+          "action": "Add",
+          "targetPct": 6,
+          "note": "lean into momentum"
+        },
+        {
+          "sym": "MUU",
+          "action": "Add",
+          "targetPct": 6,
+          "note": "lean into momentum"
+        },
+        {
+          "sym": "MSFU",
+          "action": "Add",
+          "targetPct": 6,
+          "note": "lean into momentum"
+        },
+        {
+          "sym": "ASML",
           "action": "Buy",
-          "targetPct": 5,
-          "note": "Add strong scanner setup"
+          "targetPct": 6,
+          "note": "high-conviction setup"
         }
       ],
       "plan": [
-        "Trim the income ETF (QQQI) to 20% to free up capital.",
-        "Increase exposure to leveraged AI/Software ETFs (METU, PLTU).",
-        "Add to the leveraged semiconductor ETF (SOXL) to 6%.",
-        "Sell the underperforming semiconductor stock (SMCI).",
-        "Initiate a new position in a strong scanner setup (MCHP)."
+        "Lean into leveraged ETFs (METU, SOXL, PLTU, SPAL, MUU, MSFU) toward ~6% each - but hold a STRICT stop; they decay and can drop hard fast.",
+        "Press the strongest scanner setup: ASML: WATCH 8/12, entry 1391.62-1388.02, stop 1380.96, targets 1443.72/1480.17/1493.48, R 4.89 (~6%).",
+        "Run a small (~5%) cash buffer - stay invested for the upside.",
+        "Wider but STRICT stops. This mode can lose a lot fast - discipline is everything."
       ],
-      "read": "This aggressive plan targets ~4% monthly growth by leaning into leverage and concentration, especially in AI/Software and Semiconductors. Expect higher potential upside but also significantly larger drawdowns due to leverage and leveraged ETF decay. Strict stop discipline is crucial."
+      "read": "A ~4%/mo stretch target needs leverage + a strong tape + tight discipline; the same leverage means a bad month can run past -53%. Higher upside AND higher risk of a deep drawdown - not a promise."
     },
     "income": {
       "moves": [
@@ -148,47 +169,52 @@
           "sym": "METU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut leveraged AI/Software"
+          "note": "too volatile to park"
         },
         {
           "sym": "SOXL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut leveraged ETF"
+          "note": "too volatile to park"
+        },
+        {
+          "sym": "PLTU",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "too volatile to park"
+        },
+        {
+          "sym": "SPAL",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "too volatile to park"
+        },
+        {
+          "sym": "MUU",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "too volatile to park"
+        },
+        {
+          "sym": "MSFU",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "too volatile to park"
         },
         {
           "sym": "QQQI",
           "action": "Add",
           "targetPct": 30,
-          "note": "Increase income focus"
-        },
-        {
-          "sym": "SPY",
-          "action": "Add",
-          "targetPct": 30,
-          "note": "Add broad index for income"
-        },
-        {
-          "sym": "CRWD",
-          "action": "Trim",
-          "targetPct": 5,
-          "note": "Reduce growth stock"
-        },
-        {
-          "sym": "SMH",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Cut weak semiconductor"
+          "note": "income anchor"
         }
       ],
       "plan": [
-        "Sell all leveraged ETFs (METU, SOXL) to zero.",
-        "Increase allocation to the income ETF (QQQI) to 30%.",
-        "Add to the broad index ETF (SPY) to 30% for income potential.",
-        "Reduce exposure to the growth AI/Software stock (CRWD).",
-        "Sell the weak semiconductor holding (SMH)."
+        "Exit leveraged ETFs (METU, SOXL, PLTU, SPAL, MUU, MSFU) - too volatile for parked cash.",
+        "Build QQQI toward ~30% as your monthly-distribution anchor.",
+        "Keep the rest in broad index + a cash buffer; the distributions pay you monthly.",
+        "Low-drawdown income park - but NAV can still dip and distributions vary (not a savings account)."
       ],
-      "read": "This income-focused plan aims for steady monthly distributions with a target of around 1% monthly. It prioritizes income-generating ETFs and broad market exposure while cutting leverage and high-beta growth names. Drawdowns are expected to be minimal, but growth potential is also limited."
+      "read": "Covered-call ETFs (QQQI/JEPQ/JEPI/SPYI) can distribute ~1%/mo (~13%/yr) as steady income, but they cap upside and NAV can fall in a selloff. Good for parking cash for yield, not for growth; distributions are variable, not guaranteed."
     }
   }
 }
