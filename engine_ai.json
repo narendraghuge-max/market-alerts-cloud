@@ -1,108 +1,114 @@
 {
-  "aiTs": "12/18/2026, 5:31:11 PM (Gemini)",
-  "aiEpoch": 1797633071569,
+  "aiTs": "12/18/2026, 6:01:14 PM (auto)",
+  "aiEpoch": 1797634874865,
   "v": 11,
-  "src": "Gemini",
+  "src": "auto",
   "modes": {
     "conservative": {
       "moves": [
         {
-          "sym": "QQQI",
-          "action": "Trim",
-          "targetPct": 20,
-          "note": "Cures QQQI mandate breach to 20%"
+          "sym": "METU",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "no leverage"
         },
         {
           "sym": "SOXL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut leveraged ETF to zero exposure"
-        },
-        {
-          "sym": "SPAL",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Cut space leveraged ETF to zero"
-        },
-        {
-          "sym": "MUU",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Exit broken semiconductor leverage"
-        },
-        {
-          "sym": "MSFU",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Exit broken software leverage"
-        },
-        {
-          "sym": "METU",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Exit software leverage to preserve…"
+          "note": "no leverage"
         },
         {
           "sym": "PLTU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit software leverage for safety"
+          "note": "no leverage"
+        },
+        {
+          "sym": "SPAL",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "no leverage"
+        },
+        {
+          "sym": "MUU",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "no leverage"
+        },
+        {
+          "sym": "MSFU",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "no leverage"
+        },
+        {
+          "sym": "QQQI",
+          "action": "Trim",
+          "targetPct": 20,
+          "note": "cap single name"
         }
       ],
       "plan": [
-        "Trim QQQI down to 20% to resolve the concentration mandate breach. Sell all leveraged ETFs including SOXL, SPAL, MUU, MSFU, METU, and PLTU to zero. Establish a large cash buffer to protect capital against market downturns. Prioritize broad index and income holdings while maintaining strict stops."
+        "Exit leveraged ETFs (METU, SOXL, PLTU, SPAL, MUU, MSFU) - they decay and can gap against you.",
+        "Trim QQQI (26%) to ~20% to cap single-name risk.",
+        "Lean on income (QQQI) + broad index; hold a 15-20% cash buffer.",
+        "Use tight stops - the goal is small, steady gains and shallow drawdowns."
       ],
-      "read": "Targeting ~1.5%/mo with capital preservation as the core focus. Expect very low drawdowns and reduced volatility, but upside is intentionally limited by heavy cash buffers."
+      "read": "A ~1.5%/mo steady target is realistic for a de-risked book; expect calmer swings but you give up some upside in strong tapes. Preservation first."
     },
     "balanced": {
       "moves": [
         {
+          "sym": "METU",
+          "action": "Trim",
+          "targetPct": 3,
+          "note": "cut leverage/decay"
+        },
+        {
           "sym": "SOXL",
           "action": "Trim",
           "targetPct": 2,
-          "note": "Maintain minimal leverage exposure"
+          "note": "cut leverage/decay"
+        },
+        {
+          "sym": "PLTU",
+          "action": "Trim",
+          "targetPct": 2,
+          "note": "cut leverage/decay"
         },
         {
           "sym": "SPAL",
           "action": "Trim",
           "targetPct": 1,
-          "note": "Trim leveraged space exposure"
+          "note": "cut leverage/decay"
         },
         {
           "sym": "MUU",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Exit broken semiconductor leverage"
+          "action": "Trim",
+          "targetPct": 1,
+          "note": "cut leverage/decay"
         },
         {
           "sym": "MSFU",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Exit broken software leverage"
-        },
-        {
-          "sym": "METU",
           "action": "Trim",
-          "targetPct": 3,
-          "note": "Reduce leveraged software risk"
-        },
-        {
-          "sym": "PLTU",
-          "action": "Trim",
-          "targetPct": 2,
-          "note": "Scale back leveraged exposure"
+          "targetPct": 1,
+          "note": "cut leverage/decay"
         },
         {
           "sym": "PANW",
           "action": "Buy",
           "targetPct": 4,
-          "note": "Add high-scoring scanner long setup"
+          "note": "scanner top setup"
         }
       ],
       "plan": [
-        "Trim QQQI to cure the mandate breach, then rebalance exposure across broad indexes and quality tech. Reduce leverage in SOXL, SPAL, METU, and PLTU while completely cutting broken positions like MUU and MSFU. Establish a ~10% cash buffer by matching total adds against total trims."
+        "Keep leveraged ETFs small (<=3%) and on tight stops - they decay and amplify drawdowns.",
+        "Hold single names near ~25% max.",
+        "Best fresh setup: PANW: ACCUMULATE 10/12, entry 486.96-486.09, stop 484.27, targets 503.5/507.13/511.29, R 6.15. A starter (~4%) only if it triggers.",
+        "Hold a ~10% cash buffer and respect every stop."
       ],
-      "read": "Targeting ~2.5%/mo through balanced risk-first growth. Balances broad index stability with selective high-score tech additions, keeping drawdowns manageable at moderate leverage."
+      "read": "A ~2.5%/mo target is aggressive but not impossible in a strong tape; hinges on cutting concentration/leverage + consistency. Expect losing months - size so a bad one (~-31%) doesn't force your hand."
     },
     "aggressive": {
       "moves": [
@@ -110,49 +116,52 @@
           "sym": "METU",
           "action": "Add",
           "targetPct": 6,
-          "note": "Press winning software leverage setup"
+          "note": "lean into momentum"
         },
         {
           "sym": "SOXL",
           "action": "Add",
           "targetPct": 6,
-          "note": "Press momentum in semiconductor…"
+          "note": "lean into momentum"
         },
         {
           "sym": "PLTU",
           "action": "Add",
           "targetPct": 6,
-          "note": "Press winning software leverage setup"
+          "note": "lean into momentum"
         },
         {
           "sym": "SPAL",
           "action": "Add",
           "targetPct": 6,
-          "note": "Press momentum in space leverage"
+          "note": "lean into momentum"
         },
         {
           "sym": "MUU",
           "action": "Add",
           "targetPct": 6,
-          "note": "Press momentum in semiconductor…"
+          "note": "lean into momentum"
         },
         {
           "sym": "MSFU",
           "action": "Add",
           "targetPct": 6,
-          "note": "Press momentum in software leverage"
+          "note": "lean into momentum"
         },
         {
           "sym": "PANW",
           "action": "Buy",
           "targetPct": 6,
-          "note": "Add highest-scoring scanner long setup"
+          "note": "high-conviction setup"
         }
       ],
       "plan": [
-        "Cure QQQI concentration breach first while leaning into high-scoring long setups and leverage. Add aggressively to winning leveraged positions like METU, SOXL, PLTU, SPAL, MUU, and MSFU based on current strength. Buy PANW at a 6% allocation to maximize upside potential."
+        "Lean into leveraged ETFs (METU, SOXL, PLTU, SPAL, MUU, MSFU) toward ~6% each - but hold a STRICT stop; they decay and can drop hard fast.",
+        "Press the strongest scanner setup: PANW: ACCUMULATE 10/12, entry 486.96-486.09, stop 484.27, targets 503.5/507.13/511.29, R 6.15 (~6%).",
+        "Run a small (~5%) cash buffer - stay invested for the upside.",
+        "Wider but STRICT stops. This mode can lose a lot fast - discipline is everything."
       ],
-      "read": "Targeting ~4%/mo with stretch growth, but beware of severe drawdown risks and compounding leverage decay. A bad month can erase substantial equity very quickly."
+      "read": "A ~4%/mo stretch target needs leverage + a strong tape + tight discipline; the same leverage means a bad month can run past -53%. Higher upside AND higher risk of a deep drawdown - not a promise."
     },
     "income": {
       "moves": [
@@ -160,49 +169,52 @@
           "sym": "METU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit leveraged software for safety"
+          "note": "too volatile to park"
         },
         {
           "sym": "SOXL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit leveraged semiconductor exposure"
+          "note": "too volatile to park"
         },
         {
           "sym": "PLTU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit leveraged software exposure"
+          "note": "too volatile to park"
         },
         {
           "sym": "SPAL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit leveraged space exposure"
+          "note": "too volatile to park"
         },
         {
           "sym": "MUU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit leveraged semiconductor exposure"
+          "note": "too volatile to park"
         },
         {
           "sym": "MSFU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit leveraged software exposure"
+          "note": "too volatile to park"
         },
         {
           "sym": "QQQI",
           "action": "Add",
           "targetPct": 30,
-          "note": "Rotate cash into monthly distributions"
+          "note": "income anchor"
         }
       ],
       "plan": [
-        "Sell all high-beta single names and leveraged ETFs including METU, SOXL, PLTU, SPAL, MUU, and MSFU to zero. Rotate freed capital and existing funds to add to QQQI for monthly dividend distributions. Maintain a solid cash buffer and focus strictly on yield generation over capital appreciation."
+        "Exit leveraged ETFs (METU, SOXL, PLTU, SPAL, MUU, MSFU) - too volatile for parked cash.",
+        "Build QQQI toward ~30% as your monthly-distribution anchor.",
+        "Keep the rest in broad index + a cash buffer; the distributions pay you monthly.",
+        "Low-drawdown income park - but NAV can still dip and distributions vary (not a savings account)."
       ],
-      "read": "Targeting ~1%/mo via steady monthly distributions. Prioritizes reliable income and lower drawdowns over growth, though principal value remains subject to market risk."
+      "read": "Covered-call ETFs (QQQI/JEPQ/JEPI/SPYI) can distribute ~1%/mo (~13%/yr) as steady income, but they cap upside and NAV can fall in a selloff. Good for parking cash for yield, not for growth; distributions are variable, not guaranteed."
     }
   }
 }
