@@ -1,6 +1,6 @@
 {
-  "aiTs": "12/21/2026, 8:31:24 PM (Gemini)",
-  "aiEpoch": 1797903084109,
+  "aiTs": "12/22/2026, 4:01:18 AM (Gemini)",
+  "aiEpoch": 1797930078493,
   "v": 11,
   "src": "Gemini",
   "modes": {
@@ -10,53 +10,54 @@
           "sym": "SOXL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut leveraged ETF exposure completely"
+          "note": "Cut leveraged ETF exposure"
         },
         {
           "sym": "SPAL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit stopped space leverage"
+          "note": "Cut leveraged ETF exposure"
         },
         {
           "sym": "MUU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut failed semiconductor leverage"
+          "note": "Cut underperforming semis"
         },
         {
           "sym": "MSFU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit broken software leverage"
+          "note": "Cut underperforming software"
         },
         {
           "sym": "SMH",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Remove core sector below stop"
+          "note": "Cut underperforming semis"
         },
         {
           "sym": "SMCI",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit weak single name below stop"
+          "note": "Cut underperforming semis"
         },
         {
           "sym": "QQQI",
           "action": "Trim",
           "targetPct": 20,
-          "note": "Cure concentration breach under 20%"
+          "note": "Reduce concentration, favor income"
         }
       ],
       "plan": [
-        "Liquidate all stopped leveraged ETFs to remove decay and margin danger.",
-        "Cut broken core sector and single-name holdings flagged by the scanner.",
-        "Trim income concentration to resolve the hard mandate breach.",
-        "Build a substantial cash buffer for capital preservation.",
-        "Maintain tight stops on remaining positions to limit downside."
+        "Sell all leveraged ETFs (SOXL, SPAL) to zero.",
+        "Exit all semiconductor holdings (SMH, SMCI, MUU) and underperforming software (MSFU).",
+        "Reduce QQQI concentration to 20% to manage risk.",
+        "This plan prioritizes capital preservation by reducing leverage and volatile assets.",
+        "It aims for lower, steadier returns with reduced drawdown potential.",
+        "A larger cash buffer is implicitly created by these sales."
       ],
-      "read": "Targeting ~1.5%/mo in conservative mode focuses heavily on capital preservation by eliminating leverage and raising cash. The main risk is missing out if tech aggressively rebounds, but it protects you from margin calls."
+      "read": "This mode focuses on preserving capital with minimal drawdown. Expect lower growth, around 1.5% per month, with significantly reduced risk. It's designed for stability over aggressive gains."
     },
     "balanced": {
       "moves": [
@@ -64,47 +65,48 @@
           "sym": "SOXL",
           "action": "Trim",
           "targetPct": 2,
-          "note": "Maintain minimal leveraged allocation"
+          "note": "Reduce leveraged ETF exposure"
         },
         {
           "sym": "SPAL",
           "action": "Trim",
           "targetPct": 2,
-          "note": "Keep low space leverage size"
+          "note": "Reduce leveraged ETF exposure"
         },
         {
           "sym": "MUU",
           "action": "Trim",
           "targetPct": 1,
-          "note": "Reduce semiconductor leverage risk"
+          "note": "Reduce underperforming semis"
         },
         {
           "sym": "MSFU",
           "action": "Trim",
           "targetPct": 1,
-          "note": "Scale down software leverage"
+          "note": "Reduce underperforming software"
         },
         {
           "sym": "QQQI",
           "action": "Trim",
           "targetPct": 20,
-          "note": "Cure QQQI concentration breach"
+          "note": "Reduce concentration, favor income"
         },
         {
           "sym": "DDOG",
           "action": "Buy",
           "targetPct": 4,
-          "note": "Add strong scanner long setup"
+          "note": "Add strong scanner setup"
         }
       ],
       "plan": [
-        "Trim leveraged ETFs down to small, manageable sizes.",
-        "Reduce QQQI to cure the single-name concentration breach.",
-        "Deploy freed capital into DDOG, a top scanner long setup.",
-        "Maintain a moderate cash buffer around 10 percent.",
-        "Keep overall risk aligned with risk-first growth."
+        "Trim leveraged ETFs (SOXL, SPAL) to a minimal 2% each.",
+        "Reduce exposure to underperforming MUU and MSFU.",
+        "Trim QQQI to 20% to lower concentration risk.",
+        "Add DDOG, a high-scoring scanner setup, to the portfolio.",
+        "This plan balances growth with risk management.",
+        "It aims for steady growth around 2.5% per month with controlled drawdowns."
       ],
-      "read": "Targeting ~2.5%/mo balances steady growth with measured risk reduction by trimming leverage and adding strong setups. Risk includes remaining exposure to tech volatility and potential margin pressures if markets drop."
+      "read": "This balanced approach seeks risk-first growth, targeting around 2.5% per month. It reduces leverage and concentration while adding a promising new name. Drawdowns are expected to be moderate."
     },
     "aggressive": {
       "moves": [
@@ -112,53 +114,54 @@
           "sym": "METU",
           "action": "Add",
           "targetPct": 6,
-          "note": "Press working software leverage"
+          "note": "Increase exposure to strong AI name"
         },
         {
           "sym": "SOXL",
           "action": "Add",
           "targetPct": 6,
-          "note": "Increase semiconductor leverage…"
+          "note": "Increase leveraged ETF exposure"
         },
         {
           "sym": "SPAL",
           "action": "Add",
           "targetPct": 6,
-          "note": "Scale up space leverage"
+          "note": "Increase leveraged ETF exposure"
         },
         {
           "sym": "MUU",
           "action": "Add",
           "targetPct": 6,
-          "note": "Increase semiconductor leverage"
+          "note": "Increase exposure to strong semis"
         },
         {
           "sym": "MSFU",
           "action": "Add",
           "targetPct": 6,
-          "note": "Scale up software leverage"
+          "note": "Increase exposure to strong AI name"
         },
         {
           "sym": "SMCI",
           "action": "Add",
           "targetPct": 6,
-          "note": "Press high scoring setup"
+          "note": "Increase exposure to strong semis"
         },
         {
           "sym": "DDOG",
           "action": "Buy",
           "targetPct": 6,
-          "note": "Initiate top scanner long setup"
+          "note": "Add strong scanner setup"
         }
       ],
       "plan": [
-        "Press winning positions and add to high-scoring leveraged setups.",
-        "Increase exposure in qualified long setups strictly per discipline.",
-        "Keep a smaller cash buffer of roughly 5 percent.",
-        "Accept higher volatility in exchange for stretch growth.",
-        "Enforce strict stop-loss discipline to manage heavy margin risk."
+        "Increase exposure to strong AI/Software names (METU, MSFU) to 6% each.",
+        "Add to leveraged ETFs (SOXL, SPAL) and strong semiconductor names (MUU, SMCI) to 6% each.",
+        "Initiate a new position in DDOG at 6%, a top scanner setup.",
+        "This aggressive plan concentrates risk in high-conviction, high-scoring names.",
+        "It aims for aggressive growth around 4% per month, accepting higher potential drawdowns.",
+        "Strict stop discipline is crucial due to increased leverage and concentration."
       ],
-      "read": "Targeting ~4%/mo in aggressive mode leans heavily into leverage and concentrated tech exposure for maximum upside. The primary risk is severe drawdown and daily volatility decay that can trigger rapid margin calls."
+      "read": "This aggressive mode aims for high growth, targeting around 4% per month, by concentrating in top-rated names and increasing leverage. Expect significantly higher potential upside and downside, with leveraged ETFs experiencing daily decay. Strict stop discipline is paramount."
     },
     "income": {
       "moves": [
@@ -166,59 +169,60 @@
           "sym": "METU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Remove high-beta leveraged software"
+          "note": "Exit AI/Software, focus on income"
         },
         {
           "sym": "SOXL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit volatile semiconductor leverage"
+          "note": "Exit leveraged ETF"
         },
         {
           "sym": "PLTU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut leveraged tech exposure"
+          "note": "Exit leveraged ETF"
         },
         {
           "sym": "SPAL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit space leverage"
+          "note": "Exit leveraged ETF"
         },
         {
           "sym": "MUU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Remove semiconductor leverage"
+          "note": "Exit leveraged ETF"
         },
         {
           "sym": "MSFU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut software leverage"
+          "note": "Exit leveraged ETF"
         },
         {
           "sym": "SMH",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Exit weak semiconductor sector"
+          "note": "Exit semiconductors"
         },
         {
           "sym": "QQQI",
           "action": "Add",
           "targetPct": 30,
-          "note": "Rotate heavily into monthly…"
+          "note": "Increase income focus"
         }
       ],
       "plan": [
-        "Rotate out of all high-beta and leveraged holdings.",
-        "Cut weak single names and sector funds flagged for exit.",
-        "Increase allocation to QQQI for steady monthly distributions.",
-        "Park cash into high-yield income vehicles.",
-        "Prioritize lower overall drawdown and reliable cash flow."
+        "Sell all leveraged ETFs (SOXL, PLTU, SPAL) and volatile single names (METU, MUU, MSFU, SMH).",
+        "Increase QQQI allocation to 30% to maximize income generation.",
+        "This plan prioritizes steady monthly income and capital preservation.",
+        "It aims for lower, consistent distributions around 1% per month.",
+        "Drawdowns are minimized by exiting high-beta assets.",
+        "This strategy is designed for cash-like income, not aggressive growth."
       ],
-      "read": "Targeting ~1%/mo prioritizes steady monthly distributions by rotating into income ETFs and cutting leverage. Note that distributions are variable and underlying net asset values can still fall during a market selloff."
+      "read": "This income-focused mode prioritizes steady monthly distributions and capital preservation, targeting around 1% per month. It minimizes risk by exiting leverage and high-beta single names, focusing on income-generating assets like QQQI. NAV can still decline in market downturns."
     }
   }
 }
