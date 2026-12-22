@@ -1,228 +1,220 @@
 {
-  "aiTs": "12/22/2026, 3:01:26 PM (Gemini)",
-  "aiEpoch": 1797969686642,
+  "aiTs": "12/22/2026, 3:31:26 PM (auto)",
+  "aiEpoch": 1797971486378,
   "v": 11,
-  "src": "Gemini",
+  "src": "auto",
   "modes": {
     "conservative": {
       "moves": [
         {
+          "sym": "METU",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "no leverage"
+        },
+        {
+          "sym": "PLTU",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "no leverage"
+        },
+        {
           "sym": "SOXL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut leveraged ETF exposure"
+          "note": "no leverage"
         },
         {
           "sym": "SPAL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut leveraged ETF exposure"
-        },
-        {
-          "sym": "MUU",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Cut leveraged ETF exposure"
+          "note": "no leverage"
         },
         {
           "sym": "MSFU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut high-beta tech exposure"
+          "note": "no leverage"
         },
         {
-          "sym": "SMCI",
+          "sym": "MUU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut high-beta tech exposure"
+          "note": "no leverage"
         },
         {
           "sym": "QQQI",
           "action": "Trim",
           "targetPct": 20,
-          "note": "Reduce concentration, favor income"
-        },
-        {
-          "sym": "SPY",
-          "action": "Add",
-          "targetPct": 25,
-          "note": "Increase broad index exposure"
+          "note": "cap single name"
         }
       ],
       "plan": [
-        "Sell all leveraged ETFs (SOXL, SPAL, MUU) to zero.",
-        "Sell high-beta tech names (MSFU, SMCI) that are underperforming.",
-        "Trim QQQI to reduce concentration and favor income.",
-        "Add to SPY to increase broad market exposure.",
-        "This plan prioritizes capital preservation with reduced leverage.",
-        "Expect a lower target return and smaller drawdowns."
+        "Exit leveraged ETFs (METU, PLTU, SOXL, SPAL, MSFU, MUU) - they decay and can gap against you.",
+        "Trim QQQI (26%) to ~20% to cap single-name risk.",
+        "Lean on income (QQQI) + broad index; hold a 15-20% cash buffer.",
+        "Use tight stops - the goal is small, steady gains and shallow drawdowns."
       ],
-      "read": "This plan aims for capital preservation with a target monthly return around 1.5%. It significantly reduces leverage and focuses on broad market and income-generating assets, leading to lower expected drawdowns."
+      "read": "A ~1.5%/mo steady target is realistic for a de-risked book; expect calmer swings but you give up some upside in strong tapes. Preservation first."
     },
     "balanced": {
       "moves": [
         {
-          "sym": "QQQI",
+          "sym": "METU",
           "action": "Trim",
-          "targetPct": 20,
-          "note": "Reduce concentration, favor income"
+          "targetPct": 3,
+          "note": "cut leverage/decay"
+        },
+        {
+          "sym": "PLTU",
+          "action": "Trim",
+          "targetPct": 2,
+          "note": "cut leverage/decay"
         },
         {
           "sym": "SOXL",
           "action": "Trim",
           "targetPct": 2,
-          "note": "Reduce leveraged ETF exposure"
+          "note": "cut leverage/decay"
         },
         {
           "sym": "SPAL",
           "action": "Trim",
           "targetPct": 1,
-          "note": "Reduce leveraged ETF exposure"
-        },
-        {
-          "sym": "MUU",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Cut leveraged ETF exposure"
+          "note": "cut leverage/decay"
         },
         {
           "sym": "MSFU",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Cut high-beta tech exposure"
+          "action": "Trim",
+          "targetPct": 1,
+          "note": "cut leverage/decay"
         },
         {
-          "sym": "SMCI",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Cut high-beta tech exposure"
+          "sym": "MUU",
+          "action": "Trim",
+          "targetPct": 1,
+          "note": "cut leverage/decay"
         },
         {
-          "sym": "ORCL",
+          "sym": "ASTS",
           "action": "Buy",
-          "targetPct": 5,
-          "note": "Add quality tech exposure"
+          "targetPct": 4,
+          "note": "scanner top setup"
         }
       ],
       "plan": [
-        "Trim QQQI to reduce concentration and favor income.",
-        "Reduce exposure to leveraged ETFs SOXL and SPAL.",
-        "Sell underperforming leveraged ETF MUU and high-beta tech MSFU, SMCI.",
-        "Add Oracle (ORCL) as a quality tech holding.",
-        "This plan balances risk reduction with growth opportunities.",
-        "Expect a moderate target return around 2.5% per month."
+        "Keep leveraged ETFs small (<=3%) and on tight stops - they decay and amplify drawdowns.",
+        "Hold single names near ~25% max.",
+        "Best fresh setup: ASTS: WATCH 10/12, entry 29.91-29.88, stop 29.68, targets 30.57/31.35/32.5, R 2.96. A starter (~4%) only if it triggers.",
+        "Hold a ~10% cash buffer and respect every stop."
       ],
-      "read": "This balanced approach targets around 2.5% monthly return by reducing leverage and concentration while adding a quality tech name. It aims for risk-first growth with a moderate buffer."
+      "read": "A ~2.5%/mo target is aggressive but not impossible in a strong tape; hinges on cutting concentration/leverage + consistency. Expect losing months - size so a bad one (~-30.72%) doesn't force your hand."
     },
     "aggressive": {
       "moves": [
         {
-          "sym": "QQQI",
-          "action": "Trim",
-          "targetPct": 15,
-          "note": "Reduce concentration, add leverage"
+          "sym": "METU",
+          "action": "Add",
+          "targetPct": 6,
+          "note": "lean into momentum"
+        },
+        {
+          "sym": "PLTU",
+          "action": "Add",
+          "targetPct": 6,
+          "note": "lean into momentum"
         },
         {
           "sym": "SOXL",
           "action": "Add",
           "targetPct": 6,
-          "note": "Increase leveraged ETF exposure"
+          "note": "lean into momentum"
         },
         {
           "sym": "SPAL",
           "action": "Add",
           "targetPct": 6,
-          "note": "Increase leveraged ETF exposure"
-        },
-        {
-          "sym": "MUU",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Cut underperforming leveraged ETF"
+          "note": "lean into momentum"
         },
         {
           "sym": "MSFU",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Cut underperforming tech exposure"
+          "action": "Add",
+          "targetPct": 6,
+          "note": "lean into momentum"
         },
         {
-          "sym": "SMCI",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Cut underperforming tech exposure"
+          "sym": "MUU",
+          "action": "Add",
+          "targetPct": 6,
+          "note": "lean into momentum"
         },
         {
-          "sym": "ORCL",
+          "sym": "ASTS",
           "action": "Buy",
-          "targetPct": 5,
-          "note": "Add quality tech exposure"
+          "targetPct": 6,
+          "note": "high-conviction setup"
         }
       ],
       "plan": [
-        "Trim QQQI to reduce concentration while freeing capital.",
-        "Increase exposure to leveraged ETFs SOXL and SPAL.",
-        "Sell underperforming leveraged ETF MUU and tech MSFU, SMCI.",
-        "Add Oracle (ORCL) as a quality tech holding.",
-        "This plan aggressively pursues growth by increasing leverage.",
-        "Expect a higher target return around 4% but with significantly larger potential drawdowns."
+        "Lean into leveraged ETFs (METU, PLTU, SOXL, SPAL, MSFU, MUU) toward ~6% each - but hold a STRICT stop; they decay and can drop hard fast.",
+        "Press the strongest scanner setup: ASTS: WATCH 10/12, entry 29.91-29.88, stop 29.68, targets 30.57/31.35/32.5, R 2.96 (~6%).",
+        "Run a small (~5%) cash buffer - stay invested for the upside.",
+        "Wider but STRICT stops. This mode can lose a lot fast - discipline is everything."
       ],
-      "read": "This aggressive plan targets around 4% monthly return by increasing leverage and concentrating in high-conviction names, including leveraged ETFs. It carries the highest risk of significant drawdowns due to amplified volatility and leverage decay."
+      "read": "A ~4%/mo stretch target needs leverage + a strong tape + tight discipline; the same leverage means a bad month can run past -52%. Higher upside AND higher risk of a deep drawdown - not a promise."
     },
     "income": {
       "moves": [
         {
-          "sym": "QQQI",
-          "action": "Add",
-          "targetPct": 30,
-          "note": "Increase income focus"
+          "sym": "METU",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "too volatile to park"
+        },
+        {
+          "sym": "PLTU",
+          "action": "Sell",
+          "targetPct": 0,
+          "note": "too volatile to park"
         },
         {
           "sym": "SOXL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut leveraged ETF exposure"
+          "note": "too volatile to park"
         },
         {
           "sym": "SPAL",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut leveraged ETF exposure"
-        },
-        {
-          "sym": "MUU",
-          "action": "Sell",
-          "targetPct": 0,
-          "note": "Cut leveraged ETF exposure"
+          "note": "too volatile to park"
         },
         {
           "sym": "MSFU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut high-beta tech exposure"
+          "note": "too volatile to park"
         },
         {
-          "sym": "SMCI",
+          "sym": "MUU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut high-beta tech exposure"
+          "note": "too volatile to park"
         },
         {
-          "sym": "SPY",
+          "sym": "QQQI",
           "action": "Add",
-          "targetPct": 20,
-          "note": "Add broad index for stability"
+          "targetPct": 30,
+          "note": "income anchor"
         }
       ],
       "plan": [
-        "Increase QQQI allocation to maximize income potential.",
-        "Sell all leveraged ETFs (SOXL, SPAL, MUU) to zero.",
-        "Sell high-beta tech names (MSFU, SMCI) that are underperforming.",
-        "Add SPY to provide a stable broad market component.",
-        "This plan prioritizes steady monthly income over growth.",
-        "Expect a lower target return around 1% per month with minimal drawdowns."
+        "Exit leveraged ETFs (METU, PLTU, SOXL, SPAL, MSFU, MUU) - too volatile for parked cash.",
+        "Build QQQI toward ~30% as your monthly-distribution anchor.",
+        "Keep the rest in broad index + a cash buffer; the distributions pay you monthly.",
+        "Low-drawdown income park - but NAV can still dip and distributions vary (not a savings account)."
       ],
-      "read": "This income-focused plan targets around 1% monthly return by prioritizing QQQI and broad index ETFs, while eliminating leverage. It aims for low drawdowns and reliable distributions, though NAV can still decline in market selloffs."
+      "read": "Covered-call ETFs (QQQI/JEPQ/JEPI/SPYI) can distribute ~1%/mo (~13%/yr) as steady income, but they cap upside and NAV can fall in a selloff. Good for parking cash for yield, not for growth; distributions are variable, not guaranteed."
     }
   }
 }
