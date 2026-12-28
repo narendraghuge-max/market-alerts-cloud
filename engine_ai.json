@@ -1,6 +1,6 @@
 {
-  "aiTs": "12/28/2026, 2:01:24 PM (Gemini)",
-  "aiEpoch": 1798484484014,
+  "aiTs": "12/28/2026, 2:31:07 PM (Gemini)",
+  "aiEpoch": 1798486267089,
   "v": 11,
   "src": "Gemini",
   "modes": {
@@ -28,36 +28,35 @@
           "sym": "MSFU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut underperforming leveraged ETF"
+          "note": "Exit flagged weak position"
         },
         {
           "sym": "MUU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut underperforming leveraged ETF"
+          "note": "Exit flagged weak position"
         },
         {
           "sym": "SMCI",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut underperforming semiconductor"
+          "note": "Exit flagged weak position"
         },
         {
           "sym": "SMH",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut underperforming semiconductor"
+          "note": "Exit flagged weak position"
         }
       ],
       "plan": [
         "Reduce QQQI to 20% to lower concentration.",
-        "Sell all leveraged ETFs (SOXL, SPAL, MUU) to zero.",
-        "Sell underperforming single names (MSFU, SMCI, SMH) to cut risk.",
-        "This plan prioritizes capital preservation and low drawdown.",
-        "A significant cash buffer will be maintained.",
-        "Focus is on broad index and income for stability."
+        "Sell all leveraged ETFs (SOXL, SPAL) to cut risk.",
+        "Exit all flagged weak semiconductor and software names (MSFU, MUU, SMCI, SMH).",
+        "This plan prioritizes capital preservation and reduces overall risk.",
+        "Aims for steady, low-drawdown performance with a larger cash buffer."
       ],
-      "read": "This mode aims for slow, steady growth with minimal drawdowns, targeting around 1.5% per month. It significantly reduces leverage and focuses on capital preservation."
+      "read": "This mode focuses on capital preservation with a target of around 1.5% monthly return. It significantly reduces risk by cutting leveraged positions and exiting weak holdings, aiming for low drawdowns."
     },
     "balanced": {
       "moves": [
@@ -71,7 +70,7 @@
           "sym": "SOXL",
           "action": "Trim",
           "targetPct": 2,
-          "note": "Small exposure to leveraged ETF"
+          "note": "Minimize leveraged ETF exposure"
         },
         {
           "sym": "SPAL",
@@ -83,30 +82,29 @@
           "sym": "SMH",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut underperforming semiconductor"
+          "note": "Exit flagged weak position"
         },
         {
           "sym": "SMCI",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut underperforming semiconductor"
+          "note": "Exit flagged weak position"
         },
         {
           "sym": "AMD",
           "action": "Buy",
           "targetPct": 4,
-          "note": "Add strong scanner setup"
+          "note": "Add strong risk/reward setup"
         }
       ],
       "plan": [
-        "Trim QQQI to 20% to reduce concentration.",
-        "Reduce SOXL to a small 2% exposure.",
-        "Sell SPAL to eliminate its risk.",
-        "Sell underperforming semiconductors SMH and SMCI.",
-        "Buy AMD as a new, strong setup from the scanner.",
-        "This plan balances growth with risk management."
+        "Trim QQQI to 20% to manage concentration.",
+        "Reduce SOXL to 2% and sell SPAL to limit leverage.",
+        "Exit flagged weak semiconductor positions (SMH, SMCI).",
+        "Buy AMD as a new, strong risk/reward addition.",
+        "This plan balances growth with risk reduction, aiming for ~2.5% monthly."
       ],
-      "read": "This mode targets approximately 2.5% monthly growth by blending broad market exposure with quality tech and limited leverage. It prioritizes risk management while seeking growth."
+      "read": "This balanced approach targets about 2.5% monthly return by reducing leverage and concentration while adding a strong long setup. It aims for risk-first growth with a moderate cash buffer."
     },
     "aggressive": {
       "moves": [
@@ -114,19 +112,19 @@
           "sym": "QQQI",
           "action": "Trim",
           "targetPct": 20,
-          "note": "Reduce concentration, maintain income"
+          "note": "Reduce concentration, free capital"
         },
         {
           "sym": "METU",
           "action": "Add",
           "targetPct": 6,
-          "note": "Increase exposure to AI/Software"
+          "note": "Increase exposure to strong AI name"
         },
         {
           "sym": "PLTU",
           "action": "Add",
           "targetPct": 6,
-          "note": "Increase exposure to AI/Software"
+          "note": "Increase exposure to strong AI name"
         },
         {
           "sym": "SOXL",
@@ -138,18 +136,17 @@
           "sym": "AMD",
           "action": "Buy",
           "targetPct": 6,
-          "note": "Add strong scanner setup"
+          "note": "Add strong risk/reward setup"
         }
       ],
       "plan": [
-        "Trim QQQI to 20% to manage concentration.",
-        "Increase exposure to AI/Software with METU and PLTU to 6% each.",
-        "Add to leveraged semiconductor ETF SOXL, increasing to 6%.",
-        "Buy AMD as a new, strong setup from the scanner at 6%.",
-        "This plan embraces higher leverage and concentration for growth.",
-        "Expect higher potential gains and larger drawdowns."
+        "Trim QQQI to 20% to free up capital.",
+        "Increase exposure to AI/Software names METU and PLTU to 6% each.",
+        "Add to leveraged semiconductor ETF SOXL, increasing its position to 6%.",
+        "Buy AMD as a new, high-conviction addition at 6%.",
+        "This aggressive plan aims for ~4% monthly by concentrating on strong performers and leverage."
       ],
-      "read": "This mode aims for aggressive growth, targeting around 4% per month by concentrating positions and using leverage, including leveraged ETFs. It carries significantly higher risk and potential for large drawdowns due to leverage and ETF decay."
+      "read": "This aggressive mode targets ~4% monthly return by increasing leverage and concentrating on high-scoring setups, including leveraged ETFs. It carries significantly higher potential for both gains and losses, with daily rebalancing of leveraged ETFs and wider stops."
     },
     "income": {
       "moves": [
@@ -175,36 +172,35 @@
           "sym": "CRWD",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut high-beta growth stock"
+          "note": "Exit growth tech for income"
         },
         {
           "sym": "METU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut leveraged AI/Software"
+          "note": "Exit growth tech for income"
         },
         {
           "sym": "SNOW",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut growth stock"
+          "note": "Exit growth tech for income"
         },
         {
           "sym": "PLTU",
           "action": "Sell",
           "targetPct": 0,
-          "note": "Cut leveraged AI/Software"
+          "note": "Exit growth tech for income"
         }
       ],
       "plan": [
-        "Increase QQQI to 30% to maximize income focus.",
-        "Trim SPY and QQQ to reduce broad index exposure.",
-        "Sell growth stocks CRWD, METU, SNOW, and PLTU to zero.",
-        "This plan prioritizes steady monthly income over growth.",
-        "Leverage and high-beta names are eliminated.",
-        "Focus is on income-generating assets and capital preservation."
+        "Increase QQQI to 30% to maximize income generation.",
+        "Trim broad index ETFs SPY and QQQ to 10% and 5% respectively.",
+        "Sell all high-beta AI/Software growth names (CRWD, METU, SNOW, PLTU).",
+        "This plan prioritizes steady monthly distributions over growth.",
+        "Aims for ~1% monthly income with low drawdown, but NAV can still fall."
       ],
-      "read": "This mode targets approximately 1% monthly income through income-focused ETFs and broad index exposure, with minimal growth focus. It prioritizes capital preservation and reliable distributions, accepting lower potential gains."
+      "read": "This income-focused mode targets around 1% monthly return through distributions, prioritizing QQQI and reducing growth-oriented holdings. It aims for low drawdowns but acknowledges that NAV can still decline in market downturns."
     }
   }
 }
